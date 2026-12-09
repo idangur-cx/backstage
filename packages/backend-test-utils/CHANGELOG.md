@@ -1,5 +1,13 @@
 # @backstage/backend-test-utils
 
+## 1.13.0-next.3
+
+### Patch Changes
+
+- f7ba9b2: Updated dependency `better-sqlite3` to `^13.2.0`. That line ships prebuilt binaries for each platform, so test databases that use SQLite install without downloading or building anything.
+- Updated dependencies
+  - @backstage/backend-defaults@0.20.0-next.3
+
 ## 1.13.0-next.2
 
 ### Minor Changes

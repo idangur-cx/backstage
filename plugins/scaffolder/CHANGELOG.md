@@ -1,5 +1,13 @@
 # @backstage/plugin-scaffolder
 
+## 1.41.1-next.3
+
+### Patch Changes
+
+- 47b70fb: Fixed the `MultiEntityPicker` field not validating entity refs in the new frontend system.
+- Updated dependencies
+  - @backstage/plugin-scaffolder-react@3.1.0-next.3
+
 ## 1.41.1-next.2
 
 ### Patch Changes

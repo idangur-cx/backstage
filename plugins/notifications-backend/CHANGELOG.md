@@ -1,5 +1,11 @@
 # @backstage/plugin-notifications-backend
 
+## 0.6.12-next.2
+
+### Patch Changes
+
+- c5d9945: Fixed sending a scoped broadcast notification that replaces an existing one, so the response now returns the ID of the stored notification instead of an ID that does not exist.
+
 ## 0.6.12-next.1
 
 ### Patch Changes
